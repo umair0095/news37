@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latest news · News37</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="theme.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Reference markup for the News37 "Soft Focus" home page.
+       Static HTML: Claude Code should port this into Vue 3 components (see BRIEF.md). -->
+  <nav class="navbar navbar-expand-md n37-navbar" aria-label="Main">
+    <div class="container-lg">
+      <a class="navbar-brand n37-brand" href="#">News37</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto ms-md-4">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+        </ul>
+        <!-- Logged-out state -->
+        <div class="d-flex gap-2 py-2 py-md-0">
+          <a class="btn btn-outline-n37" href="#">Log in</a>
+          <a class="btn btn-primary" href="#">Sign up</a>
+        </div>
+        <!-- Logged-in state (swap in when authenticated):
+        <div class="d-flex align-items-center gap-3 py-2 py-md-0">
+          <span class="n37-username">umair_s</span>
+          <button class="btn btn-outline-n37" type="button">Log out</button>
+        </div> -->
+      </div>
+    </div>
+  </nav>
+
+  <main class="container-lg">
+    <header class="n37-hero pt-4 pt-md-5 pb-3">
+      <h1>Latest news</h1>
+      <p class="n37-sub">Headlines from across the UK, updated daily</p>
+    </header>
+
+    <section class="d-flex flex-column gap-4 pb-2" aria-label="Search and filter">
+      <form role="search" action="#">
+        <label class="n37-label d-block" for="search">Search articles</label>
+        <div class="d-flex n37-search">
+          <input id="search" class="form-control" type="search" placeholder="e.g. rail fares, peatland">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </div>
+      </form>
+      <fieldset class="border-0 p-0 m-0">
+        <legend class="n37-label float-none fs-6 mb-2">Filter by category</legend>
+        <div class="n37-chips">
+          <button class="n37-chip" type="button" aria-pressed="true">All</button>
+          <button class="n37-chip" type="button" aria-pressed="false">UK</button>
+          <button class="n37-chip" type="button" aria-pressed="false">World</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Politics</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Business</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Technology</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Science</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Sport</button>
+          <button class="n37-chip" type="button" aria-pressed="false">Entertainment</button>
+        </div>
+      </fieldset>
+    </section>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 py-4">
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-1)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Rail operators trial flexible season tickets on three commuter routes</a></h3>
+            <div class="n37-meta"><span class="n37-source">BBC News</span><span aria-hidden="true">·</span><span class="n37-tag">UK</span><span aria-hidden="true">·</span><time datetime="2026-11-19T15:45">19 Nov 2026, 15:45</time></div>
+            <p class="n37-summary">Passengers on selected lines will be able to buy bundles of ten journeys, with the trial running until next spring before a wider review.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on BBC News</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-2)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Scottish researchers map peatland carbon stores using drone surveys</a></h3>
+            <div class="n37-meta"><span class="n37-source">The Guardian</span><span aria-hidden="true">·</span><span class="n37-tag">Science</span><span aria-hidden="true">·</span><time datetime="2026-11-19T14:20">19 Nov 2026, 14:20</time></div>
+            <p class="n37-summary">A three-year project across the Flow Country suggests restored bogs are locking away more carbon than earlier estimates assumed.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on The Guardian</a>
+              <button class="n37-heart" type="button" aria-pressed="true" aria-label="Remove from favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card n37-card--noimg">
+          
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Cross-party committee calls for clearer rules on ministerial diaries</a></h3>
+            <div class="n37-meta"><span class="n37-source">Sky News</span><span aria-hidden="true">·</span><span class="n37-tag">Politics</span><span aria-hidden="true">·</span><time datetime="2026-11-19T13:05">19 Nov 2026, 13:05</time></div>
+            <p class="n37-summary">MPs say a single public register of meetings would make it easier to see who ministers meet and why, and want it in place before the next session.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on Sky News</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-4)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">High street bakery chain plans 40 new shops across the Midlands</a></h3>
+            <div class="n37-meta"><span class="n37-source">The Independent</span><span aria-hidden="true">·</span><span class="n37-tag">Business</span><span aria-hidden="true">·</span><time datetime="2026-11-19T12:30">19 Nov 2026, 12:30</time></div>
+            <p class="n37-summary">The expansion is expected to create around 600 jobs, with most openings planned for town centres rather than retail parks.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on The Independent</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-1)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Councils test AI tool to speed up planning application checks</a></h3>
+            <div class="n37-meta"><span class="n37-source">BBC News</span><span aria-hidden="true">·</span><span class="n37-tag">Technology</span><span aria-hidden="true">·</span><time datetime="2026-11-19T11:50">19 Nov 2026, 11:50</time></div>
+            <p class="n37-summary">Five local authorities are piloting software that flags missing documents early, though officers will still make every final decision.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on BBC News</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card n37-card--noimg">
+          
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Coastal cities agree shared plan to tackle rising flood risk</a></h3>
+            <div class="n37-meta"><span class="n37-source">The Guardian</span><span aria-hidden="true">·</span><span class="n37-tag">World</span><span aria-hidden="true">·</span><time datetime="2026-11-19T10:15">19 Nov 2026, 10:15</time></div>
+            <p class="n37-summary">Mayors from twelve port cities signed a framework at a summit in Lisbon, pledging to share data on sea defences and early-warning systems.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on The Guardian</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-3)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Championship side completes late comeback to reach cup quarter-finals</a></h3>
+            <div class="n37-meta"><span class="n37-source">Sky News</span><span aria-hidden="true">·</span><span class="n37-tag">Sport</span><span aria-hidden="true">·</span><time datetime="2026-11-19T09:40">19 Nov 2026, 09:40</time></div>
+            <p class="n37-summary">Two goals in the final ten minutes turned the tie around in front of a sell-out crowd, setting up a trip to top-flight opposition next month.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on Sky News</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-4)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">West End revival of forgotten 1950s musical announces full cast</a></h3>
+            <div class="n37-meta"><span class="n37-source">The Independent</span><span aria-hidden="true">·</span><span class="n37-tag">Entertainment</span><span aria-hidden="true">·</span><time datetime="2026-11-19T08:55">19 Nov 2026, 08:55</time></div>
+            <p class="n37-summary">The production opens in February after a sold-out run in Manchester, with several original songs restored from archive recordings.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on The Independent</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="n37-card">
+          <div class="n37-card-img" style="background:var(--n37-img-1)" role="img" aria-label="Placeholder for article image"></div>
+          <div class="n37-card-body">
+            <h3 class="n37-card-title"><a href="#">Volunteers restore Victorian lido ahead of planned summer reopening</a></h3>
+            <div class="n37-meta"><span class="n37-source">BBC News</span><span aria-hidden="true">·</span><span class="n37-tag">UK</span><span aria-hidden="true">·</span><time datetime="2026-11-18T19:30">18 Nov 2026, 19:30</time></div>
+            <p class="n37-summary">A community trust has raised enough to repair the pool's original tiling and hopes to welcome swimmers back for the first time in two decades.</p>
+            <div class="n37-card-foot">
+              <a class="n37-read" href="#">Read on BBC News</a>
+              <button class="n37-heart" type="button" aria-pressed="false" aria-label="Save to favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.2-8.6C1.3 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 20.7 8.4 19.2 11.4 17 15.65 12 20 12 20z"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <nav aria-label="Pagination" class="pb-5">
+      <ul class="pagination n37-pagination justify-content-center flex-wrap">
+        <li class="page-item disabled"><span class="page-link">Previous</span></li>
+        <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="n37-footer">
+    <div class="container-lg py-4 d-flex flex-column flex-md-row gap-2 gap-md-4 align-items-md-baseline">
+      <span class="n37-brand">News37</span>
+      <p class="m-0">News37 brings together headlines from UK news RSS feeds. Every article links to its original publisher.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

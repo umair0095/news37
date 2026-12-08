@@ -1,0 +1,5 @@
+# index.html here is generated output and is correctly gitignored, but it was the only tracked file in this directory,
+# so the directory itself no longer exists in the repo. `npm run build` ends with 
+# `mv ../api/static/api/spa/index.html ../api/templates/api/spa/.`, 
+# which needs the destination directory to already exist. This .gitignore is to keep the directory in the repo.
+api/templates/api/spa/index.html

@@ -1,0 +1,12 @@
+asgiref==3.9.1
+Django==6.1
+gunicorn==23.0.0
+packaging==25.0
+psycopg2-binary==2.9.10
+setuptools==78.1.1
+sqlparse==0.6.0
+wheel==0.46.2
+whitenoise==6.9.0
+dj-database-url>=2.0.0,<4.0.0
+feedparser==6.0.11
+django-crontab==0.7.1
